@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment IRR Calculator</title>
+    <link rel="stylesheet" href="css/irr-calculator.css">
+</head>
+<body>
+    <div id="app">
+        <h1>Investment IRR Calculator</h1>
+        <div class="calculator-container">
+            <div class="input-section">
+                <h2>Add Money Flow</h2>
+                <div class="input-group">
+                    <label for="flow-date">Date:</label>
+                    <input type="date" id="flow-date" />
+                </div>
+                <div class="input-group">
+                    <label for="flow-amount">Amount:</label>
+                    <input type="number" id="flow-amount" step="0.01" placeholder="Enter amount (positive or negative)" />
+                </div>
+                <button id="add-flow-button">Add Money Flow</button>
+                <div id="validation-message" class="message"></div>
+            </div>
+
+            <div class="flows-section">
+                <h2>Money Flows</h2>
+                <div id="flows-list"></div>
+            </div>
+
+            <div class="results-section">
+                <h2>Results</h2>
+                <div id="results-container">
+                    <p class="info-message">Add at least one positive and one negative money flow to calculate IRR.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="js/irr-calculator.js"></script>
+</body>
+</html>
